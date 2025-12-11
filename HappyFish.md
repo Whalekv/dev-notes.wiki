@@ -70,7 +70,7 @@
 DocumentFragment 是一种轻量级的、最小的 DOM 容器节点。
 它本质上是一个不属于主 DOM 树的临时容器，可以像普通节点一样存放子节点，但插入页面时不会产生额外的父层级结构。
 
-1. ### 创建方式
+1. #### 创建方式
 
     ```js
     const frag = document.createDocumentFragment();
