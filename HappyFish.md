@@ -19,7 +19,7 @@
 
     ```
 
-
+***
 
 # .slice()
 
@@ -64,7 +64,7 @@
 
 3. 在字符串中用法类似，但返回的是**新的字符串**
 
----
+***
 
 # DocumentFragment
 DocumentFragment 是一种轻量级的、最小的 DOM 容器节点。
